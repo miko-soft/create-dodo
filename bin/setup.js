@@ -56,6 +56,7 @@ const setup = async () => {
         { title: 'Single Page App', description: 'Effortlessly begin building browser-based Single Page Application (SPA)', value: 'spa' },
         { title: 'ElectronJS Desktop App', description: 'Initiate the development of desktop applications using the Dodo framework with ElectronJS Forge integration.', value: 'desktop-electronforge' },
         { title: 'Chrome Extension', description: 'Craft chrome extension designed to operate within the Chrome browser.', value: 'extension-chrome' },
+        { title: 'SPA + API Panel', description: 'Full-stack SPA with Express REST API, JWT auth, MongoDB and a ready-made admin/customer login panel.', value: 'spa-api-panel' },
         // { title: 'Cordova Mobile App', description: 'Quickly launch cross-platform mobile applications with Cordova and Dodo.', value: 'mobile-cordova' },
       ],
       initial: 0

@@ -8,6 +8,7 @@ It can be used for dynamic web pages, electron desktop apps, browser extensions,
 
 - one page (one route) applications - **appOne**
 - single page applications - **spa**
+- full-stack SPA with API panel - **spa-api-panel**
 - desktop applications (Windows, Linux, Mac) - **desktop-electronforge**
 - chrome extensions - **extension-chrome**
 
@@ -38,6 +39,13 @@ $ npm run start
 (when "Chrome Extension" template is choosen)
 $ npm run build
   - Build complete chrome extension ready for upload on chrome://extensions
+
+(when "SPA + API Panel" template is choosen)
+$ cp api/.env.example api/.env   # fill in MongoDB URI, API_TOKEN, PWD_SALT, AUTH_ENCRYPTION_KEY
+$ npm run api-dev                 # start API on port 9992
+$ npm run dev                     # start frontend on port 9991
+  - Open http://127.0.0.1:9991 in the browser
+  - Run 'cd api && npm run seed' to create testadmin / testcustomer (password: 12345)
 ```
 
 
@@ -48,6 +56,7 @@ Choose from a variety of code boilerplate templates to kickstart your project wi
 - **Single Page App** -- *spa* - Effortlessly begin building browser-based Single Page Application (SPA)
 - **ElectronJS Desktop App** -- *desktop-electronforge* - Initiate the development of desktop applications using the Dodo framework with ElectronJS Forge integration. (DEA)
 - **Chrome Extension** -- *extension-chrome* - Craft chrome extensions designed to operate within the Chrome browser. (ECA)
+- **SPA + API Panel** -- *spa-api-panel* - Full-stack SPA with Express REST API, JWT auth, MongoDB and a ready-made admin/customer login panel.
 - *Cordova Mobile App* -- *mobile-cordova* - Quickly launch cross-platform mobile applications with Cordova and Dodo. (IN DEVELOPMENT)
 
 
